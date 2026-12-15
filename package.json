@@ -1,0 +1,24 @@
+{
+  "name": "btw-resource-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node.js resource-gathering bot for Better Than Wolves CE 3.1.1 (Minecraft 1.6.4, protocol 78)",
+  "scripts": {
+    "postinstall": "node patch.js",
+    "start": "node index.js",
+    "watch": "node watch.js",
+    "check": "node check.js",
+    "patch": "node patch.js",
+    "test": "node patch.js && node --test tests"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "minecraft-protocol": "^0.11.6",
+    "mineflayer": "^1.0.0",
+    "mineflayer-navigate": "^0.0.10",
+    "vec3": "~0.1.3"
+  },
+  "overrides": {
+    "ursa": "npm:ursa-purejs@0.0.3"
+  }
+}

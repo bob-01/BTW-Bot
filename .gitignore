@@ -1,0 +1,15 @@
+tmp_fix*.js
+_extract_patch*.js
+node_modules/
+dumps/
+logs/
+*.log
+_tmp_*.js
+jarx/
+jarx2/
+bot-command.txt
+bot-heartbeat.json
+bot-inventory.json
+bot-inventory.txt
+trails.json
+.env
